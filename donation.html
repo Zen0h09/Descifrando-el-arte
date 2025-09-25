@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate - Descifrando el arte</title>
+    <link rel="stylesheet" href="./Styles.css">
+</head>
+
+<body>
+
+<header>
+    <div>
+        <div id="image">
+            <img src="./image (1) (1).jpg" alt="Image">
+        </div>
+        <div id="text">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="episodes.html">Episodes</a></li>
+                <li><a href="donate.html">Pay our rent</a></li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+<section class="banner">
+    <div class="banner-content">
+        <h1>Support Descifrando el arte</h1>
+        <p>Your donations help keep our podcast alive!</p>
+    </div>
+</section>
+
+<main>
+    <section id="donation">
+        <h2>Make a Donation</h2>
+        <p>Every little bit helps us continue to bring you insightful and entertaining episodes about art.</p>
+        
+        <form action="" method="post" class="donation-form">
+            <label for="name">Name:</label>
+            <input type="text" name="name" placeholder="Your Name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" name="email" placeholder="your.email@here.com" required>
+
+            <label for="amount">Donation Amount:</label>
+            <select name="amount" required>
+                <option value="">Select an amount</option>
+                <option value="5">$5</option>
+                <option value="10">$10</option>
+                <option value="20">$20</option>
+                <option value="custom">Other</option>
+            </select>
+
+            <label for="message">Message (optional):</label>
+            <textarea name="message" placeholder="Leave us a note!"></textarea>
+
+            <input type="submit" value="Donate Now">
+        </form>
+    </section>
+</main>
+
+<footer id="Bottom">
+    <form action="" method="get">
+        <label for="email">Please type in your email so we
+            can offer you more information about our podcast
+        </label>
+        <input type="email" name="email"
+        placeholder="your.email@here.com">
+        <input type="submit" name="send"
+        value="send">
+    </form>
+    <form action="" method="get">
+        <label for="feedback">Please let us know what you think</label>
+        <input type="text" name="feedback"
+        placeholder="something special">
+        <input type="submit" name="send"
+        value="send">
+    </form>
+</footer>
+
+</body>
+</html>

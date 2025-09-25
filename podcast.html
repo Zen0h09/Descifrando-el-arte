@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Podcast Video - Descifrando el arte</title>
+    <link rel="stylesheet" href="Styles.css" />
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f9f9f9;
+            text-align: center;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        .video-container {
+            margin: 30px auto;
+            max-width: 800px;
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 ratio */
+            height: 0;
+        }
+
+        .video-container iframe,
+        .video-container video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        .description {
+            max-width: 800px;
+            margin: auto;
+            font-size: 1.1rem;
+            color: #555;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🎙️ Podcast Video: Episode 1</h1>
+
+    <!-- Video section -->
+    <div class="video-container">
+        <!-- Option 1: Embed from YouTube (replace the URL below) -->
+        <iframe 
+            src="https://youtu.be/dQw4w9WgXcQ?si=0cC9AM73uM_S8EWh" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+        </iframe>
+
+        <!-- Option 2: Use a local video (uncomment to use) -->
+        <!--
+        <video controls>
+            <source src="your-podcast-video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        -->
+    </div>
+
+    <!-- Description section -->
+    <div class="description">
+        <p>
+            In this episode of <strong>Descifrando el arte</strong>, we explore the fascinating world of surrealism and how it reshaped modern art. 🎨
+        </p>
+    </div>
+
+</body>
+</html>
